@@ -49,6 +49,15 @@ This theme is animated. However, the animation remains basic, with lights flashi
 **Epsilon**  
 <img src="ressources/images/epsilon_theme.png" alt="Epsilon theme">  
 
+**Community Wallpapers :**  
+<img src="themes/ghibli/home_1.png" alt="Home 1">  
+<img src="themes/ghibli/home_2.png" alt="Home 2">  
+<img src="themes/ghibli/home_3.png" alt="Home 3">  
+<img src="themes/ghibli/explorer.png" alt="Explorer">  
+<img src="themes/ghibli/menu.png" alt="Menu">  
+
+[See more here](https://github.com/100Sp4rk100/Lambda-OS/tree/master/themes)
+
 - Other wallpapers are also included.
 
 See [all wallpapers](#all-backgrounds).
@@ -124,7 +133,7 @@ You can import a `.theme` using [Lambda File Exchanger](https://100sp4rk100.gith
 
 For more information on how to create a dynamic profile, refer to the [tutorials](#tutorials) section.
 
-[See somes users theme here](./themes/THEMES.md).
+[See somes users theme here](https://github.com/100Sp4rk100/Lambda-OS/tree/master/themes).
 
 ### Add a wallpaper
 To add a background by recompiling the userland, you need to add your image in `PNG` format to this folder: `apps/theme_gestion/customs_backgrounds`.
@@ -274,7 +283,7 @@ If you want to share your theme with friends, click on `Download theme`, and the
 **Tips:**
 If you want to test a theme with a custom background or icons, first test the colors without the icons and background, as this will significantly speed up the theme download to the calculator. Once you've selected the desired colors, re-enable the icons and background.
 
-[See somes users theme here](./themes/THEMES.md).
+[See somes users theme here](https://github.com/100Sp4rk100/Lambda-OS/tree/master/themes).
 
 ## Create a custom animation
 <img src="ressources/images/creeper.gif" alt="Creeper">  
